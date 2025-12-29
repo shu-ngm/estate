@@ -1,11 +1,11 @@
-import { useEffect, useRef, useState } from "react";
+import { useEffect } from "react";
 import reactLogo from "./assets/react.svg";
 import viteLogo from "/vite.svg";
 import "./App.css";
 import { setEstates, useEstate } from "./estate";
 
 function App() {
-  const { count1, count2, setEstate, useSelector } = useEstate("persist");
+  const { count1, count2, setEstate } = useEstate("persist");
   useEffect(() => {
     console.log("count1", count1);
   }, [count1]);

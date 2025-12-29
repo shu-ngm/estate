@@ -1,8 +1,5 @@
-import { useEffect, useRef, useState } from "react";
-import reactLogo from "./assets/react.svg";
-import viteLogo from "/vite.svg";
 import "./App.css";
-import { setEstates, useEstate } from "./estate";
+import { useEstate } from "./estate";
 
 function App() {
   const { setEstate, useSelector } = useEstate("persist");
@@ -51,32 +48,6 @@ function App() {
         >
           obj.a is {objA?.a}
         </button>
-
-        {/* <button
-          onClick={() => {
-            setEstate({
-              obj: (obj) => ({
-                ...obj,
-                a: { ...obj.get("a"), b: obj.get("a")!.b + 1 },
-              }),
-            });
-          }}
-        >
-          obj.b
-        </button>
-
-        <button
-          onClick={() => {
-            setEstate({
-              obj: (obj) => ({
-                ...obj,
-                a: { ...obj.get("a"), c: obj.get("a")!.c + 1 },
-              }),
-            });
-          }}
-        >
-          obj.c
-        </button> */}
 
         <p>
           Edit <code>src/App.tsx</code> and save to test HMR

@@ -66,5 +66,11 @@ export default function Page() {
 ## Notes
 When using persistence with Next.js, keep in mind that server-side rendering won't have access to the persisted data, so the initial values will be displayed for a moment after page load.
 
+## Examples
+Check out the [Vite Example](./vite-example) for a complete demonstration of features including:
+- State persistence
+- Complex state objects (Map)
+- Selectors and performance optimization
+
 <!-- ## Documentation
 For more details and code examples, please refer to the Github repository. -->
